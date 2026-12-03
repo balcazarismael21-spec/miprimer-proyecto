@@ -1,0 +1,3 @@
+print('Cual es tu nombtre')
+nombre=input()
+print(' Hola ', nombre)
